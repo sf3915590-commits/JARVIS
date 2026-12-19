@@ -53,6 +53,10 @@ npm run dev
 
 To start its local gateway, set the desired provider key in the terminal environment, then run `python .\backend\server.py` from `JARVIS_CHAT_WORKSPACE`. Supported providers are OpenAI, Anthropic, and Gemini. The gateway uses the repository's root `brain.py` for the local JARVIS path.
 
+## Quality checks
+
+See [JARVIS Quality Watch](docs/quality-watch.md) for the offline test and build gate, GitHub Actions setup, and the remaining live Windows checks.
+
 ## Credential and data handling
 
 Set credentials in the local process or operating-system environment. Do not add API keys, passwords, tokens, `.env` files, session profiles, memory stores, logs, or generated output to Git. The repository ignore rules exclude these local files.
